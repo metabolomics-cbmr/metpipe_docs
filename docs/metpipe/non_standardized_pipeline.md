@@ -18,7 +18,7 @@ metpipe recognizes a default list of QC sample types, e.g. `BL`, `PO`, `NIST`, `
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --run-module prep_yaml `
     --raw "/mnt/e/Projects/MP001/raw/PL_LIPS_PASEF" `
     --qc "BL,PO,NIST,CP,ABC,DEF"
@@ -39,7 +39,7 @@ If the file names don't follow the standardized naming, give the sample informat
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --run-module prep_meta `
     --raw "/mnt/e/Projects/MP001/raw/PL_LIPS_PASEF"
 ```
@@ -55,7 +55,7 @@ In both sheets, fill in the sample information for each file, e.g. sample name, 
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --run-module prep_yaml `
     --raw "/mnt/e/Projects/MP001/raw/PL_LIPS_PASEF" `
     --meta "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/metadata_raw.xlsx" `

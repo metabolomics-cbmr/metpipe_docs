@@ -36,7 +36,7 @@ See [Parameters](parameters.md#batch-processing) for all batch parameters, inclu
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --run-module split_batches `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/config.yml"
 ```
@@ -66,7 +66,7 @@ Run each batch from preprocessing, using that batch's config file:
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --start-from preprocessing `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/PL_LIPS_PASEF_b1/config_b1.yml"
 ```
@@ -84,7 +84,7 @@ Merge the batch peaktables:
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --run-module merge_batches `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/config.yml"
 ```
@@ -96,7 +96,7 @@ Then evaluate the merge:
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --run-module evaluate_merge `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/config.yml"
 ```
@@ -110,7 +110,7 @@ Start from the internal standard QC step, which skips preprocessing and output c
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --start-from qc `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/config.yml"
 ```

@@ -17,7 +17,7 @@ The examples below use the raw data folder `E:\Projects\MP001\raw\PL_LIPS_PASEF`
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --run-module prep_yaml `
     --raw "/mnt/e/Projects/MP001/raw/PL_LIPS_PASEF" `
     --mzmine-user "/mnt/e/path/to/your_name.mzuser"
@@ -52,7 +52,7 @@ See [Parameters](parameters.md) for a description of every parameter.
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --start-from preprocessing `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/config.yml"
 ```

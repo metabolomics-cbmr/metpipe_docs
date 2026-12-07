@@ -51,7 +51,7 @@ All modules are run with the same Docker command pattern:
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R <arguments>
 ```
 
@@ -114,7 +114,7 @@ To change filtering thresholds, normalization methods or other post-processing s
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --start-from post_processing `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/config.yml"
 ```
@@ -130,7 +130,7 @@ The first run saves the MZmine parameters it used as `mzmine_parameters_pos.mzba
 ```powershell
 docker run -it `
     -v E:/:/mnt/e `
-    qiangao/metpipe:1.1 `
+    mpcbmr/metpipe:1.1 `
     Rscript /wd/prepare_run_workflow.R --start-from preprocessing `
     --config "/mnt/e/Projects/MP001/peaktable/PL_LIPS_PASEF/config.yml"
 ```
